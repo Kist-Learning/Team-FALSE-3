@@ -1,0 +1,32 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+	int n=0,i=0,j=0;
+	printf("\n Enter how many names: ");
+	scanf("%d",&n);
+	fflush(stdin);
+	char s[n][50],temp[50];
+	for(i=0;i<n;i++) //input
+	{
+		printf("\n Enter name[%d]:",i);
+		gets(s[i]);
+	}
+	for(i=0;i<n;i++)
+	{
+		for(j=i+1;j<n;j++)
+		{
+			if(strcmp(s[i],s[j])>0)
+			{
+				strcpy(temp,s[j]);
+				strcpy(s[j],s[i]);
+				strcpy(s[i],temp);
+			}
+		}
+	}
+	for(i=0;i<n;i++)//output
+	{
+		printf("\n name[%d]: %s",i,s[i]);
+	}
+	return 0;
+}
