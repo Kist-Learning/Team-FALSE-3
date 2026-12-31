@@ -1,34 +1,46 @@
 #include<stdio.h>
 #include<math.h>
+int check(int);
 int main()
 {
-	int i=0,num1=0,count=0,temp=0,temp1=0,sum=0,n=0,t=0;
-	int rem=0;
-	printf("enter a number");
-	scanf("%d",&num1);
-	temp=num1;
-	temp1=num1;
-	t=num1;
-	for(temp1=t;temp1>0;temp1=temp1/10)
+	int n=0;
+	char res=0;
+	printf("\nenter a number");
+	scanf("%d",&n);
+	res=check(n);
+	if(res==1)
 	{
-		num1=num1/10;
-		count++;
+		printf("\nthe number is armstrong");
 	}
-	printf("enter number in digit is %d",count);
-		for(temp=t;temp>0;temp=temp/10)
-		{
-			rem=temp%10;
-			sum=sum+pow(rem,count);
-			
-		}
-		if(t==sum)
-		{
-			printf("\nthe number %d is armstrong",t);
-		}
-		else
-		{
-			printf("\nthe number %d is  not armstrong",t);	
-		}
-	
+	else
+	{
+		printf("\nthe number is not armstrong");
+	}
 	return 0;
+}
+int check(int a)
+{
+int temp=0,count=0,rem=0,rev=0,temp1=0;
+temp=a;
+temp1=a;
+int sum=0;
+while(a>0)
+{
+	a=a/10;
+	count++;
+}
+while(temp1>0)
+{
+	rem=temp1%10;
+	sum=sum+pow(rem,count);
+	temp1 = temp1 / 10;
+}
+if(sum==temp)
+{
+	return 1;
+}
+else
+{
+return 0;
+}
 }
