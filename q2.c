@@ -8,7 +8,7 @@ int main()
 
 	while(count<3)
      {
-     	printf("\nEnter the pin for access: ");
+     	printf("\nPlease enter the pin for access: ");
 		scanf("%d",&new);
      	if(new==pin)
     {
