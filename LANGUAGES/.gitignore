@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.exe
+*.out
+.env
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+.coverage

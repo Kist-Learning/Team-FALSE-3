@@ -1,0 +1,6 @@
+:root{font-family:system-ui,sans-serif;color:#18212f;background:#f5f7fb;line-height:1.6}
+*{box-sizing:border-box}body{margin:0}header{padding:1rem 8%;background:white}nav{display:flex;gap:1.5rem}a{color:#2357a5;text-decoration:none}
+main{max-width:960px;margin:auto;padding:2rem}.hero{padding:5rem 0}.eyebrow{letter-spacing:.2em;color:#557}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;max-width:760px}
+.button{display:inline-block;padding:.7rem 1rem;border-radius:.5rem;background:#2357a5;color:white}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}article{padding:1rem;background:white;border-radius:.8rem;box-shadow:0 5px 20px #172b4d12}
+footer{text-align:center;padding:2rem;color:#667}
