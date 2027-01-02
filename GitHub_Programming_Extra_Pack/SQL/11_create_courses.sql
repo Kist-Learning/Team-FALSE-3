@@ -1,0 +1,1 @@
+CREATE TABLE courses (course_id INTEGER PRIMARY KEY, course_name VARCHAR(100) NOT NULL);

@@ -1,0 +1,1 @@
+CREATE TABLE students (student_id INTEGER PRIMARY KEY, name VARCHAR(80) NOT NULL, marks DECIMAL(5,2));
